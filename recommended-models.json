@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11",
+  "recommended": {
+    "cursor": ["auto", "composer-*", "claude-opus-5*", "claude-sonnet-5*", "gpt-5.5*", "grok-4.7*"],
+    "anthropic": ["claude-opus-5*", "claude-sonnet-5*", "claude-haiku-5*"],
+    "openai": ["gpt-5.5", "gpt-5.5-mini", "gpt-5.3-codex"],
+    "codex": ["gpt-5.5*", "gpt-5.3-codex*"],
+    "xai": ["grok-4.7*"],
+    "grok": ["grok-4.7*"],
+    "google": ["gemini-3*-pro*", "gemini-3*-flash*"]
+  },
+  "hidden": {
+    "*": ["*-preview-*", "*-experimental*", "*-exp-*"],
+    "openai": ["babbage*", "davinci*", "text-embedding-*", "tts-*", "whisper-*", "dall-e-*", "omni-moderation-*", "gpt-image-*"],
+    "google": ["embedding-*", "text-embedding-*", "aqa", "imagen-*"]
+  }
+}
