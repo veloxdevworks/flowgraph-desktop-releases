@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-11",
+  "recommended": {
+    "*": [
+      "*claude-haiku-5.5*",
+      "*claude-haiku-5-5*",
+      "*claude-5.5-haiku*",
+      "*claude-5-5-haiku*",
+      "*claude-sonnet-5.5*",
+      "*claude-sonnet-5-5*",
+      "*claude-5.5-sonnet*",
+      "*claude-5-5-sonnet*",
+      "*claude-opus-5.5*",
+      "*claude-opus-5-5*",
+      "*claude-5.5-opus*",
+      "*claude-5-5-opus*",
+      "*claude-fable-5.2*",
+      "*claude-fable-5-2*",
+      "*claude-5.2-fable*",
+      "*claude-5-2-fable*",
+      "*gpt-6.2-sol*",
+      "*gpt-6-2-sol*",
+      "*gpt-6.2-astra*",
+      "*gpt-6-2-astra*",
+      "*gpt-6.1-terra*",
+      "*gpt-6-1-terra*",
+      "*composer-2.5*",
+      "*composer-2-5*",
+      "*grok-4.7*",
+      "*grok-4-7*",
+      "*muse-spark*",
+      "*muse-wonder*"
+    ]
+  },
+  "hidden": {
+    "*": [
+      "*-preview-*",
+      "*-experimental*",
+      "*-exp-*"
+    ],
+    "openai": [
+      "babbage*",
+      "davinci*",
+      "text-embedding-*",
+      "tts-*",
+      "whisper-*",
+      "dall-e-*",
+      "omni-moderation-*",
+      "gpt-image-*"
+    ],
+    "google": [
+      "embedding-*",
+      "text-embedding-*",
+      "aqa",
+      "imagen-*"
+    ]
+  }
+}
